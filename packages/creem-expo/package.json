@@ -1,0 +1,32 @@
+{
+  "name": "creem-expo",
+  "version": "0.1.0",
+  "description": "Creem payment integration SDK for Expo/React Native apps",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "jest"
+  },
+  "keywords": [
+    "creem",
+    "expo",
+    "react-native",
+    "payments",
+    "checkout",
+    "subscriptions",
+    "saas"
+  ],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-native": ">=0.72.0",
+    "react-native-webview": ">=13.0.0",
+    "expo-linking": ">=6.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "~18.3.0",
+    "typescript": "~5.8.0"
+  }
+}
